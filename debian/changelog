@@ -1,3 +1,10 @@
+hifiberry-autorec (0.1.6) stable; urgency=medium
+
+  * Add album identification tool and Discogs/MusicBrainz lookup backends
+  * Fix sbuild packaging: add ca-certificates build-dep, set CARGO_HOME/RUSTUP_HOME, install Rust via rustup (Trixie rustc too old)
+
+ -- HiFiBerry <support@hifiberry.com>  Sun, 09 Aug 2026 19:00:00 +0000
+
 hifiberry-autorec (0.1.5) stable; urgency=medium
 
   * Add man pages for all tools (autorecord, cue_creator, pause_analyzer, vu_meter)
